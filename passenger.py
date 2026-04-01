@@ -164,7 +164,7 @@ class PassengerDashboard:
                                          bg="white", fg="#e65100", bd=2, relief=tk.GROOVE,
                                          height=220)
         self.prop_frame.pack(fill=tk.X)
-        self.prop_frame.pack_propagate(False)
+        self.prop_frame.pack_propagate(True)
 
         pbar = tk.Frame(self.prop_frame, bg="white")
         pbar.pack(fill=tk.X, padx=10, pady=6)
