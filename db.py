@@ -11,7 +11,7 @@ from mysql.connector import pooling, Error
 DB_CONFIG = {
     "host":     "localhost",
     "user":     "root",
-    "password": "sqlserver@123",          # ← your MySQL password (blank if none)
+    "password": "",          # ← your MySQL password (blank if none)
     "database": "railway_porter_system",
 }
 _pool = None
